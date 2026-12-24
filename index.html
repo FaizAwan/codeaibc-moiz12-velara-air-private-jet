@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><link rel="icon" href="data:,"><title>VELARA AIR — Private Jet Charter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#060b16;color:#eef2f8;font-family:Manrope,system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+:root{--gold:#c9a45c;--gold2:#e8cf96;--mut:#9fb0c3;--line:rgba(255,255,255,.13);--card:#0b1424}
+a{color:inherit;text-decoration:none}button,input,select{min-height:44px;font:inherit}
+.wrap{width:min(1240px,92%);margin:auto}
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(16px);background:linear-gradient(180deg,rgba(4,8,16,.82),rgba(4,8,16,.35));border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-weight:800;letter-spacing:.34em;font-size:15px}.logo span{color:var(--gold)}
+.links{display:flex;gap:26px;font-size:13px;font-weight:600;color:#d6deea}.links a{padding:10px 2px}
+.cta{background:var(--gold);color:#141005;border:0;border-radius:999px;padding:0 20px;font-weight:800;cursor:pointer}
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;overflow:hidden}
+.hero-bg{position:absolute;inset:-4%;background:url(assets/img1.jpg) center/cover;transform:scale(1.06);transition:transform .6s ease-out;will-change:transform}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,7,14,.88) 0%,rgba(3,7,14,.55) 45%,rgba(3,7,14,.08) 75%),linear-gradient(0deg,#060b16 2%,transparent 45%)}
+.hero-in{position:relative;z-index:2;width:min(1240px,92%);margin:auto;padding:140px 0 42px}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:var(--gold2);font-weight:800}
+h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(52px,9vw,118px);line-height:.92;margin:16px 0 18px;max-width:760px}
+h1 em{color:var(--gold2)}
+.lead{color:#d3dce9;font-size:clamp(16px,2vw,19px);line-height:1.65;max-width:560px}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin:30px 0}
+.stat b{font-family:"Cormorant Garamond",serif;font-size:38px;color:#fff;display:block;line-height:1}.stat span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.book{background:rgba(8,15,28,.78);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(18px);border-radius:20px;padding:16px;display:grid;grid-template-columns:1fr auto 1fr 1fr 1fr auto;gap:12px;align-items:end;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+label{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold2);font-weight:800;display:block;margin-bottom:7px}
+select,input{width:100%;background:#0d182b;color:#fff;border:1px solid var(--line);border-radius:12px;padding:0 13px}
+.swap{width:44px;border-radius:50%;border:1px solid var(--line);background:#12203a;color:var(--gold2);cursor:pointer;font-size:18px}
+.estimate{grid-column:1/-1;color:#dbe5f2;font-size:14px;display:none;background:rgba(201,164,92,.12);border:1px solid rgba(201,164,92,.35);padding:13px 15px;border-radius:12px;line-height:1.6}
+.marquee{border-block:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;color:#c8d3e2;font-weight:700;letter-spacing:.22em;font-size:12px;text-transform:uppercase}
+.marquee div{display:inline-block;animation:scroll 28s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(40px,6vw,68px);line-height:1.02;margin:12px 0 16px}
+.sub{color:var(--mut);line-height:1.7;max-width:640px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:34px 0 20px}
+.tab{border:1px solid var(--line);background:transparent;color:#dbe5f2;border-radius:999px;padding:0 18px;cursor:pointer;font-weight:700}
+.tab.on{background:var(--gold);color:#141005;border-color:var(--gold)}
+.fleet{display:grid;grid-template-columns:1.25fr 1fr;gap:0;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--card)}
+.fleet img{width:100%;height:100%;min-height:420px;object-fit:cover;display:block}
+.fleet-body{padding:38px}.fleet-body h3{font-family:"Cormorant Garamond",serif;font-size:42px;margin:0 0 8px;font-weight:500}
+.spec{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0}.spec div{border-top:1px solid var(--line);padding-top:12px}.spec b{display:block;font-size:20px}.spec span{color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.price{color:var(--gold2);font-weight:800;font-size:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.card img{width:100%;height:220px;object-fit:cover;display:block}.card div{padding:24px}.card h3{margin:0 0 8px;font-size:20px}.card p{color:var(--mut);line-height:1.65;margin:0}
+.route{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:22px 4px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.route b{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:500}.route span{color:var(--mut)} .route strong{color:var(--gold2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}.split img{width:100%;height:560px;object-fit:cover;border-radius:24px}
+.checks{list-style:none;padding:0;margin:26px 0;display:grid;gap:14px}.checks li{padding-left:30px;position:relative;color:#d6deea;line-height:1.55}.checks li:before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
+.pano{height:52vh;min-height:360px;background:url(assets/img2.jpg) center/cover;position:relative;display:flex;align-items:center}
+.pano:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,8,16,.78),transparent 65%)}
+.pano .wrap{position:relative;z-index:2}.pano h2{max-width:560px}
+details{border-bottom:1px solid var(--line);padding:8px 0}summary{cursor:pointer;font-weight:700;padding:14px 0;min-height:44px}details p{color:var(--mut);line-height:1.7}
+footer{border-top:1px solid var(--line);padding:48px 0 70px;color:var(--mut);line-height:1.7}
+.reveal{transform:translateY(10px);transition:.8s ease}.reveal.in{transform:none}
+@media(max-width:900px){.links{display:none}.book{grid-template-columns:1fr 1fr}.swap{display:none}.book .cta{grid-column:1/-1}.fleet,.split{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}.fleet img{min-height:260px}.split img{height:340px}section{padding:64px 0}.hero-in{padding-top:110px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#">VELARA <span>AIR</span></a><nav class="links"><a href="#fleet">Fleet</a><a href="#routes">Routes</a><a href="#cabin">Cabin</a><a href="#faq">FAQ</a></nav><button class="cta" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Request a flight</button></div></header>
+
+<main>
+<div class="hero" id="top"><div class="hero-bg" id="heroBg"></div><div class="hero-in">
+<div class="eyebrow">Private aviation · On your schedule</div>
+<h1>The sky,<br><em>without the queue.</em></h1>
+<p class="lead">Board in minutes, fly direct to 5,000+ airports, and land closer to where you actually need to be. Your aircraft, your timetable, your cabin.</p>
+<div class="stats">
+<div class="stat"><b data-count="5000">0</b><span>Airports served</span></div>
+<div class="stat"><b data-count="15">0</b><span>Min. boarding</span></div>
+<div class="stat"><b data-count="24">0</b><span>Hour concierge</span></div>
+<div class="stat"><b data-count="120">0</b><span>Aircraft access</span></div>
+</div>
+
+<form class="book" id="book">
+<div><label for="from">From</label><select id="from"><option>Dubai</option><option>London</option><option>New York</option><option>Karachi</option><option>Paris</option><option>Singapore</option></select></div>
+<button type="button" class="swap" id="swap" aria-label="Swap cities">⇄</button>
+<div><label for="to">To</label><select id="to"><option>London</option><option>Dubai</option><option>New York</option><option>Paris</option><option>Singapore</option><option>Karachi</option></select></div>
+<div><label for="date">Departure</label><input type="date" id="date"></div>
+<div><label for="pax">Passengers</label><select id="pax"><option>2</option><option>4</option><option selected>6</option><option>8</option><option>12</option><option>16</option></select></div>
+<button class="cta" type="submit" style="height:44px">Estimate flight →</button>
+<div class="estimate" id="estimate" role="status"></div>
+</form>
+</div></div>
+
+<div class="marquee"><div>Dubai ✦ London ✦ New York ✦ Paris ✦ Singapore ✦ Karachi ✦ Maldives ✦ Geneva ✦ Los Angeles ✦ Tokyo ✦&nbsp; Dubai ✦ London ✦ New York ✦ Paris ✦ Singapore ✦ Karachi ✦ Maldives ✦ Geneva ✦ Los Angeles ✦ Tokyo ✦&nbsp;</div></div>
+
+<section id="fleet"><div class="wrap reveal">
+<div class="eyebrow">The fleet</div><h2>Choose how far<br>luxury takes you.</h2>
+<p class="sub">From a light jet for a same-day meeting to an ultra-long-range cabin with a bedroom — matched to your route, not the other way round.</p>
+<div class="tabs" id="tabs"></div>
+<div class="fleet"><img id="fleetImg" src="assets/img1.jpg" alt="Private jet in flight above the clouds">
+<div class="fleet-body"><h3 id="fleetName"></h3><p class="sub" id="fleetDesc"></p>
+<div class="spec"><div><b id="sPax"></b><span>Passengers</span></div><div><b id="sRange"></b><span>Range</span></div><div><b id="sSpeed"></b><span>Cruise speed</span></div><div><b id="sBag"></b><span>Baggage</span></div></div>
+<p class="price" id="fleetPrice"></p><button class="cta" style="height:46px;margin-top:14px" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Fly this aircraft</button>
+</div></div></div></section>
+
+<section id="routes" style="background:#08101f"><div class="wrap reveal">
+<div class="eyebrow">Signature routes</div><h2>City to city,<br>door to door.</h2>
+<div id="routeList" style="margin-top:30px"></div>
+<p class="sub" style="margin-top:18px;font-size:13px">Indicative one-way estimates for a midsize jet. Final quote depends on aircraft, airport fees and date.</p>
+</div></section>
+
+<section id="cabin"><div class="wrap split reveal">
+<img src="assets/img3.jpg" alt="Luxury private jet cabin with cream leather seats">
+<div><div class="eyebrow">Inside the cabin</div><h2>A lounge that<br>happens to fly.</h2>
+<p class="sub">Hand-stitched leather, a full galley, high-speed Wi-Fi and seats that become flat beds. Work, dine, sleep — arrive already recovered.</p>
+<ul class="checks"><li>Private terminal — arrive 15 minutes before departure</li><li>Chef-designed catering, from breakfast to a tasting menu</li><li>Ground transfer waiting on the tarmac at both ends</li><li>Pets, instruments and oversized luggage welcome</li></ul>
+<button class="cta" style="height:46px" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Plan my flight</button></div>
+</div></section>
+
+<div class="pano"><div class="wrap"><div class="eyebrow">Wheels up in hours</div><h2>Your jet is fuelled.<br>Where to?</h2><button class="cta" style="height:48px" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Request a quote</button></div></div>
+
+<section><div class="wrap reveal"><div class="eyebrow">Why Velara</div><h2>Private, without<br>the paperwork.</h2>
+<div class="grid3">
+<article class="card"><img src="assets/img4.jpg" alt="Fine dining catering aboard a private jet"><div><h3>Dining at 41,000 ft</h3><p>Menus built around you — your chef, your vintage, your dietary needs, served when you ask.</p></div></article>
+<article class="card"><img src="assets/img5.jpg" alt="Spacious Gulfstream cabin interior"><div><h3>Space to think</h3><p>Conference seating, a divan and a quiet rear cabin. Boardroom in the morning, bedroom by night.</p></div></article>
+<article class="card"><img src="assets/img6.jpg" alt="Gulfstream jet at golden hour above clouds"><div><h3>Empty-leg savings</h3><p>One-way repositioning flights at a fraction of the charter price, released to members first.</p></div></article>
+</div></div></section>
+
+<section id="faq" style="background:#08101f"><div class="wrap reveal">
+<div class="eyebrow">Questions</div><h2>Before you fly</h2>
+<details open><summary>How quickly can I depart?</summary><p>Often within 4–6 hours of confirmation, subject to aircraft position and permits. For planned trips, booking 48 hours ahead gives the widest choice.</p></details>
+<details><summary>What is included in the price?</summary><p>The aircraft, crew, fuel, standard catering, airport and handling fees, and ground transfers on request. Your quote itemises everything before you commit.</p></details>
+<details><summary>Can I change my departure time?</summary><p>Yes — that is the point of chartering. Most changes within the same day are accommodated at no extra charter fee, subject to crew duty limits.</p></details>
+<details><summary>Which airports can you use?</summary><p>Over 5,000 worldwide, including small regional airfields commercial airlines cannot serve — often landing 30–60 minutes closer to your destination.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="logo">VELARA <span>AIR</span></div><p>Private jet charter · Concierge available 24/7<br>Estimates shown are indicative. Final pricing confirmed in your written quote.</p></div></footer>
+
+<script>
+var fleet=[
+{name:"Light Jet — Phenom 300",img:"assets/img6.jpg",desc:"Nimble and efficient for short hops and same-day returns. Ideal for 2–6 travellers who value time over space.",pax:"6",range:"3,650 km",speed:"835 km/h",bag:"6 cases",price:"From $3,200 / hour"},
+{name:"Midsize — Citation Longitude",img:"assets/img5.jpg",desc:"A stand-up cabin, flat floor and coast-to-coast range. The business traveller's favourite for 4–8 passengers.",pax:"8",range:"6,480 km",speed:"882 km/h",bag:"10 cases",price:"From $5,400 / hour"},
+{name:"Heavy — Gulfstream G550",img:"assets/img1.jpg",desc:"Three cabin zones, a full galley and intercontinental range. Sleep flat, dine properly, land fresh.",pax:"14",range:"12,500 km",speed:"904 km/h",bag:"20 cases",price:"From $8,900 / hour"},
+{name:"Ultra Long Range — G700",img:"assets/img3.jpg",desc:"The flagship: bedroom, shower option and the quietest cabin in its class, non-stop between continents.",pax:"16",range:"13,890 km",speed:"956 km/h",bag:"24 cases",price:"From $12,500 / hour"}];
+var tabs=document.getElementById('tabs');
+fleet.forEach(function(f,i){var b=document.createElement('button');b.className='tab'+(i==2?' on':'');b.textContent=f.name.split('—')[0].trim();b.onclick=function(){document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('on')});b.classList.add('on');show(i)};tabs.appendChild(b)});
+function show(i){var f=fleet[i];fleetImg.src=f.img;fleetName.textContent=f.name;fleetDesc.textContent=f.desc;sPax.textContent=f.pax;sRange.textContent=f.range;sSpeed.textContent=f.speed;sBag.textContent=f.bag;fleetPrice.textContent=f.price}
+show(2);
+var routes=[["Dubai → London","7h 05m","$58,000"],["Karachi → Dubai","2h 10m","$18,500"],["London → New York","7h 40m","$64,000"],["Paris → Singapore","12h 20m","$98,000"],["Dubai → Maldives","4h 15m","$36,000"]];
+routeList.innerHTML=routes.map(function(r){return '<div class="route"><b>'+r[0]+'</b><span>Flight time '+r[1]+' · Midsize / heavy jet</span><strong>from '+r[2]+'</strong></div>'}).join('');
+var dist={"Dubai-London":5500,"London-Dubai":5500,"Dubai-New York":11000,"New York-Dubai":11000,"London-New York":5550,"New York-London":5550,"Karachi-Dubai":1200,"Dubai-Karachi":1200,"Paris-Singapore":10700,"Singapore-Paris":10700,"Dubai-Paris":5250,"Paris-Dubai":5250,"Dubai-Singapore":5800,"Singapore-Dubai":5800,"London-Paris":340,"Paris-London":340,"Karachi-London":6300,"London-Karachi":6300};
+swap.onclick=function(){var t=from.value;from.value=to.value;to.value=t};
+document.getElementById('book').addEventListener('submit',function(e){e.preventDefault();
+var km=dist[from.value+'-'+to.value]||4200, hrs=km/850, rate=pax.value>10?8900:pax.value>6?5400:4200, cost=Math.round(hrs*rate/500)*500;
+var d=date.value?new Date(date.value+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):'your chosen date';
+estimate.style.display='block';
+estimate.innerHTML='<strong>'+from.value+' → '+to.value+'</strong> · '+d+' · '+pax.value+' passengers<br>Approx. '+km.toLocaleString()+' km · '+hrs.toFixed(1)+' flight hours · Estimated charter <strong style="color:#e8cf96">$'+cost.toLocaleString()+'</strong> one-way. A concierge will confirm aircraft and final quote.';});
+document.querySelectorAll('[data-count]').forEach(function(el){var end=+el.dataset.count,t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1400,1);el.textContent=Math.round(end*p).toLocaleString()+(p==1&&end>=1000?'+':'');if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+document.querySelector('.hero').addEventListener('pointermove',function(e){var x=(e.clientX/innerWidth-.5)*14,y=(e.clientY/innerHeight-.5)*10;heroBg.style.transform='scale(1.07) translate('+(-x)+'px,'+(-y)+'px)'});
+</script></body></html>

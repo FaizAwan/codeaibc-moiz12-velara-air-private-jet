@@ -1,2 +1,5 @@
-# codeaibc-moiz12-velara-air-private-jet
-VELARA AIR Private Jet by Moiz Ur Rehman
+# VELARA AIR Private Jet
+
+Built by **Moiz Ur Rehman** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/moiz12/velara-air-private-jet/
